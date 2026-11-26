@@ -1,0 +1,13 @@
+# 构建产物
+ScreenInk.app/
+*.app/
+build/
+*.dSYM/
+*.o
+
+# 系统
+.DS_Store
+
+# 渲染产物中体积较大、可由代码重现的部分
+gallery-sample.pdf
+gallery-preview.png
